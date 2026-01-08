@@ -1,0 +1,19 @@
+Média,logins_7d,"4,9",,
+Média,ativo_semana_4,"0,6",,
+,,,,
+Mediana,logins_7d,"3,0",,"Media e mediana não estão proximas, portanto há outlier. "
+Mediana,ativo_semana_4,"1,0",,
+,,,,
+Desvio padrão,logins_7d,"4,5",,
+Desvio padrão,ativo_semana_4,,,
+,,,,
+Usuário retido = ativo na 4a semana,,,,
+Usuários retidos,6,,,
+% de usuários retidos,60%,,,
+Churn = 1 – retenção,40%,,,alto churn
+,,,,
+P90 ,logins_7d,"10,5",,P90 estava ativo na 4a semana
+,,,,
+,logins_7d < 3,ativo_semana_4,,
+Baixo engajamento: logins_7d < 3,4,não,,
+Engajamento mínimo atingido: logins_7d ≥ 3,6,sim,,
